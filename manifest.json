@@ -1,0 +1,39 @@
+{
+   "action": {
+      "default_icon": {
+         "16": "icons/icon16.png",
+         "32": "icons/icon32.png"
+      },
+      "default_popup": "popup.html",
+      "default_title": "KT_AI Captcha"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "js": [ "content.js" ],
+      "matches": [ "http://*/*", "https://*/*" ],
+      "run_at": "document_idle"
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+   },
+   "description": "Tự đọc và điền mã captcha bằng AI chạy ngay trên máy (thuế, hóa đơn, BHXH...). Thiết kế bởi LỀNH SẦU - 0908900053.",
+   "homepage_url": "https://zalo.me/0908900053",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0c5K7m82H1Io/H/flU8GCJ37SjnnR/6FeSjgb3I6tTTM1cuQFgTpYcyECYl8qBjVFuPfCgQF7LlFHRyO0Avktc/gpffmrqmF/63mNuLVA4frWPEhVFDRyJWe5P43AozjHxqe+F7Xk5c2owEZaU04iWooB8Ds7lgA7HGYKQ50ybnFqK5R3sgQlWCicsyBxoOR1iMgEjxVD9hRkX0prans1LqkmWZ12+g1my18r+uMhiGoBzGSHw62JawkkCnI1S7t7d45gwOZxaWfPzPROlOsk+Q36l49Fd0/gJLnVHytmUhLYzk/Anvrg7aqILaPhR5Z+S+0foTg5ofTxzatr+wRMQIDAQAB",
+   "manifest_version": 3,
+   "minimum_chrome_version": "116",
+   "name": "KT_AI Captcha - Tự động đọc mã captcha",
+   "permissions": [ "storage", "offscreen", "alarms", "scripting", "cookies" ],
+   "short_name": "KT_AI Captcha",
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.6.0"
+}
